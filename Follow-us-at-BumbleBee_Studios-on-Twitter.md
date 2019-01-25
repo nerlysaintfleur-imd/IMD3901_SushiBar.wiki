@@ -1,1 +1,1 @@
-[Twitter account](https://twitter.com/BumblBeeStudios)
+* [Twitter account](https://twitter.com/BumblBeeStudios)
