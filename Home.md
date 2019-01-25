@@ -1,1 +1,1 @@
-Welcome to the IMD3901_Aventure wiki!
+Welcome to the our VR game wiki!
