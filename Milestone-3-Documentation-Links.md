@@ -13,3 +13,4 @@
 * [Safety tips in the kitchen](https://docs.google.com/document/d/18-GUHPm5inMx_G5wZ0TeB7s4wAiTJXM0LA4yEz9Qurc/edit?usp=sharing)
 * [Recipes for sushi](https://docs.google.com/document/d/1z8bwYXctfas-jXRZSsREiugL4gB5i8WwvFUP5Rz6R_E/edit?usp=sharing)
 * [Props lists](https://docs.google.com/document/d/1D1uuUCHr-G7d5KsCzGT3BDDGrHc8zHVfswbXwLHFgGk/edit?usp=sharing)
+* [Ordering Script](https://docs.google.com/document/d/1Ge4JeAImzwyI77K-YHpsyV9c8BhfH6_INtrSQ57WuOw/edit?usp=sharing)
