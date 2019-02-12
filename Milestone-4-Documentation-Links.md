@@ -4,7 +4,7 @@
 * [Gantt Chart, (This is referenced in our Documentation, it has the information each individual will be accomplish for each future weeks)](https://docs.google.com/spreadsheets/d/1rxgjObGvZsCSpERVdZrh9Ug6rdce6URCh1cfXEShl8U/edit?usp=sharing)
 
 **Twitter posts**
-* [Favour's Blog Post]()
+* [Favour's Blog Post](https://twitter.com/BumblBeeStudios/status/1095448598647435264)
 * [Nerly's Blog Post]()
 * [Radhika's Blog Post]()
 * [Sara's Blog Post]()
