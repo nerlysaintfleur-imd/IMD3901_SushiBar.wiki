@@ -7,7 +7,7 @@
 * [Favour's Blog Post](https://twitter.com/BumblBeeStudios/status/1095448598647435264)
 * [Nerly's Blog Post](https://twitter.com/BumblBeeStudios/status/1095502320438173696)
 * [Radhika's Blog Post]()
-* [Sara's Blog Post]()
+* [Sara's Blog Post](https://twitter.com/BumblBeeStudios/status/1095537218075136000)
 
 **More documentation**
 * [Ordering script](https://docs.google.com/document/d/1Ge4JeAImzwyI77K-YHpsyV9c8BhfH6_INtrSQ57WuOw/edit?usp=sharing)
