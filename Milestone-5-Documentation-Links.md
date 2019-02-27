@@ -10,5 +10,4 @@
 * [Sara's Blog Post]()
 
 **More documentation**
-* [Ordering script](https://docs.google.com/document/d/1Ge4JeAImzwyI77K-YHpsyV9c8BhfH6_INtrSQ57WuOw/edit?usp=sharing)
 * [Programming requirement document](https://docs.google.com/document/d/1vnTNyoBGdx9L4Dn6h-3dcoq8EdPg1z1jYVFOEbVZUEE/edit?usp=sharing)
