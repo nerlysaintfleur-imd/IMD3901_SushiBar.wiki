@@ -7,7 +7,7 @@
 * [Favour's Blog Post]()
 * [Nerly's Blog Post]()
 * [Radhika's Blog Post]()
-* [Sara's Blog Post]()
+* [Sara's Blog Post](https://twitter.com/BumblBeeStudios/status/1105662639143878657)
 
 **More documentation**
 * [Programming requirement document](https://docs.google.com/document/d/1vnTNyoBGdx9L4Dn6h-3dcoq8EdPg1z1jYVFOEbVZUEE/edit?usp=sharing)
