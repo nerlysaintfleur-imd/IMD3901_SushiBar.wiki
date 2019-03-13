@@ -5,8 +5,8 @@
 
 **Twitter posts**
 * [Favour's Blog Post]()
-* [Nerly's Blog Post]()
-* [Radhika's Blog Post]()
+* [Nerly's Blog Post](https://twitter.com/BumblBeeStudios/status/1105657422935265280)
+* [Radhika's Blog Post](https://twitter.com/BumblBeeStudios/status/1105659166226567169)
 * [Sara's Blog Post](https://twitter.com/BumblBeeStudios/status/1105662639143878657)
 
 **More documentation**
