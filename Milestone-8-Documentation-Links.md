@@ -1,6 +1,6 @@
 
 ***
-* [Milestone 8-Documentation](https://docs.google.com/document/d/1PDyTbQx3X1VPKWnG3BM6h8F0rrKfpa97lTKQjKrFxvg/edit?usp=sharing)
+* [Milestone 8-Documentation](https://docs.google.com/document/d/1N1meWeNwjeNRwZF_JmHxwvEFyLuWSWgl0-8SroFjHL4/edit?usp=sharing)
 * [Gantt Chart, (This is referenced in our Documentation, it has the information each individual will accomplish for the future weeks)](https://docs.google.com/spreadsheets/d/1rxgjObGvZsCSpERVdZrh9Ug6rdce6URCh1cfXEShl8U/edit?usp=sharing)
 
 **Twitter posts**
