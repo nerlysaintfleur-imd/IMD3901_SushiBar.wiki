@@ -7,5 +7,7 @@
 * [Twitter Thread Blog Post](https://twitter.com/BumblBeeStudios/status/1108152709171957761)
 
 **More documentation**
+
+***
 This document contains new objectives after making a new scope for this project entirely based o the programming aspect. Keeping it simple.
 * [Design document](https://docs.google.com/document/d/1vnTNyoBGdx9L4Dn6h-3dcoq8EdPg1z1jYVFOEbVZUEE/edit?usp=sharing)
